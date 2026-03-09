@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "home": "Home",
+    "markets": "Markets",
+    "services": "Exchange Services",
+    "listings": "Listings",
+    "analytics": "Analytics",
+    "insights": "Insights",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "adminLogin": "Admin Login",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Global Capital Markets & Exchange Technology Platform",
+    "subtitle": "Providing advanced trading infrastructure, market data, and capital markets solutions for investors and institutions worldwide.",
+    "exploreMarkets": "Explore Markets",
+    "viewData": "View Market Data"
+  },
+  "markets": {
+    "title": "Markets",
+    "equities": {
+      "title": "Equities Markets",
+      "description": "Trading platforms for global equities."
+    },
+    "derivatives": {
+      "title": "Derivatives Markets",
+      "description": "Futures and options trading infrastructure."
+    },
+    "fixedIncome": {
+      "title": "Fixed Income Markets",
+      "description": "Bond trading platforms and yield analytics."
+    },
+    "commodities": {
+      "title": "Commodities Markets",
+      "description": "Commodity derivatives and trading analytics."
+    }
+  },
+  "services": {
+    "title": "Exchange Services",
+    "listings": "Capital market listings",
+    "infrastructure": "Trading infrastructure",
+    "clearing": "Clearing services",
+    "surveillance": "Market surveillance",
+    "technology": "Exchange technology solutions"
+  },
+  "analytics": {
+    "title": "Data & Analytics",
+    "realtime": "Real-time market data feeds",
+    "historical": "Historical market datasets",
+    "dashboards": "Trading analytics dashboards",
+    "index": "Index benchmark data",
+    "intelligence": "Investment intelligence tools"
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "starter": {
+      "name": "Starter Plan",
+      "price": "$19 / month",
+      "features": {
+        "insights": "Basic market insights",
+        "dataAccess": "Limited data access"
+      }
+    },
+    "professional": {
+      "name": "Professional Plan",
+      "price": "$49 / month",
+      "features": {
+        "analytics": "Real-time market analytics",
+        "dashboards": "Advanced trading dashboards"
+      }
+    },
+    "enterprise": {
+      "name": "Enterprise Plan",
+      "price": "$99 / month",
+      "features": {
+        "fullAccess": "Full exchange data access",
+        "institutional": "Institutional analytics tools",
+        "support": "Priority support"
+      }
+    },
+    "subscribe": "Subscribe Now"
+  },
+  "footer": {
+    "description": "EQFIDERE Global Exchange Platform - Advanced trading infrastructure and market data solutions.",
+    "quickLinks": "Quick Links",
+    "products": "Products",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About Us",
+    "contact": "Contact",
+    "copyright": "© 2026 EQFIDERE. All rights reserved."
+  },
+  "auth": {
+    "loginTitle": "Login to EQFIDERE",
+    "signupTitle": "Create Your Account",
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "loginButton": "Login",
+    "signupButton": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signupLink": "Sign up here",
+    "loginLink": "Login here"
+  }
+}
